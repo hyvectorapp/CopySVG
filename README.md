@@ -51,6 +51,9 @@ A brief notification confirms whether a copy succeeded.
   correctly, as the referenced elements are not included in the copied output.
 - The `image/svg+xml` clipboard format is written only where the browser supports it (Chrome and Edge 124+);
   elsewhere Copy writes the text alone.
+- By default, Chrome does not let extensions access local files (`file://` URLs), so the **SVG image** entry stays
+  disabled on pages and SVG files opened from your computer. To allow it, open `chrome://extensions`, click
+  **Details** on CopySVG and turn on **Allow access to file URLs**.
 
 ## Privacy
 
