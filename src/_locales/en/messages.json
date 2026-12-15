@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Copy any SVG on a web page to the clipboard as SVG or PNG, open it in a new tab, or edit it in the free Hyvector editor"
+  },
+  "contextMenuTitle": {
+    "message": "SVG image"
+  },
+  "copyMenuTitle": {
+    "message": "Copy"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Copy as Bitmap"
+  },
+  "openMenuTitle": {
+    "message": "Open in new tab"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Open in Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG copied to clipboard"
+  },
+  "notificationCopyFailed": {
+    "message": "Failed to copy SVG to clipboard"
+  },
+  "notificationDecodeFailed": {
+    "message": "Failed to decode SVG data"
+  },
+  "notificationFetchFailed": {
+    "message": "Failed to fetch SVG from URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Failed to open SVG in new tab"
+  },
+  "notificationPermissionDenied": {
+    "message": "Permission required to access this SVG. Grant site access in the extension settings."
+  }
+}

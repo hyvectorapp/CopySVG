@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "ウェブページ上のSVGをSVGまたはPNGとしてクリップボードにコピー、または新しいタブや無料エディタHyvectorで開きます"
+  },
+  "contextMenuTitle": {
+    "message": "SVG画像"
+  },
+  "copyMenuTitle": {
+    "message": "コピー"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "ビットマップとしてコピー"
+  },
+  "openMenuTitle": {
+    "message": "新しいタブで開く"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Hyvectorで開く"
+  },
+  "notificationCopied": {
+    "message": "SVGをクリップボードにコピーしました"
+  },
+  "notificationCopyFailed": {
+    "message": "SVGをクリップボードにコピーできませんでした"
+  },
+  "notificationDecodeFailed": {
+    "message": "SVGデータをデコードできませんでした"
+  },
+  "notificationFetchFailed": {
+    "message": "URLからSVGを取得できませんでした"
+  },
+  "notificationOpenFailed": {
+    "message": "SVGを新しいタブで開けませんでした"
+  },
+  "notificationPermissionDenied": {
+    "message": "このSVGにアクセスするには権限が必要です。拡張機能の設定でサイトへのアクセスを許可してください。"
+  }
+}

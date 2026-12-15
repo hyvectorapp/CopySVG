@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Kopiert SVGs aus Webseiten als SVG oder PNG in die Zwischenablage, öffnet sie in einem neuen Tab oder im kostenlosen Hyvector-Editor"
+  },
+  "contextMenuTitle": {
+    "message": "SVG-Bild"
+  },
+  "copyMenuTitle": {
+    "message": "Kopieren"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Als Bitmap kopieren"
+  },
+  "openMenuTitle": {
+    "message": "In neuem Tab öffnen"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "In Hyvector öffnen"
+  },
+  "notificationCopied": {
+    "message": "SVG in Zwischenablage kopiert"
+  },
+  "notificationCopyFailed": {
+    "message": "SVG konnte nicht in die Zwischenablage kopiert werden"
+  },
+  "notificationDecodeFailed": {
+    "message": "SVG-Daten konnten nicht dekodiert werden"
+  },
+  "notificationFetchFailed": {
+    "message": "SVG konnte nicht von der URL geladen werden"
+  },
+  "notificationOpenFailed": {
+    "message": "SVG konnte nicht in neuem Tab geöffnet werden"
+  },
+  "notificationPermissionDenied": {
+    "message": "Berechtigung erforderlich. Bitte Seitenzugriff in den Erweiterungseinstellungen erlauben."
+  }
+}

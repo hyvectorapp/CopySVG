@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Web sayfalarındaki SVG'leri SVG veya PNG olarak panoya kopyalar, yeni sekmede ya da ücretsiz Hyvector düzenleyicisinde açar"
+  },
+  "contextMenuTitle": {
+    "message": "SVG görsel"
+  },
+  "copyMenuTitle": {
+    "message": "Kopyala"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Bit eşlem olarak kopyala"
+  },
+  "openMenuTitle": {
+    "message": "Yeni sekmede aç"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Hyvector'da aç"
+  },
+  "notificationCopied": {
+    "message": "SVG panoya kopyalandı"
+  },
+  "notificationCopyFailed": {
+    "message": "SVG panoya kopyalanamadı"
+  },
+  "notificationDecodeFailed": {
+    "message": "SVG verileri çözümlenemedi"
+  },
+  "notificationFetchFailed": {
+    "message": "SVG URL'den alınamadı"
+  },
+  "notificationOpenFailed": {
+    "message": "SVG yeni sekmede açılamadı"
+  },
+  "notificationPermissionDenied": {
+    "message": "Bu SVG'ye erişmek için izin gerekli. Uzantı ayarlarından site erişimine izin verin."
+  }
+}

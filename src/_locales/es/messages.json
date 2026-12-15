@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Copia cualquier SVG de una página web al portapapeles como SVG o PNG, lo abre en una pestaña nueva o en el editor gratuito Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "Imagen SVG"
+  },
+  "copyMenuTitle": {
+    "message": "Copiar"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Copiar como mapa de bits"
+  },
+  "openMenuTitle": {
+    "message": "Abrir en nueva pestaña"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Abrir en Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG copiado al portapapeles"
+  },
+  "notificationCopyFailed": {
+    "message": "No se pudo copiar el SVG al portapapeles"
+  },
+  "notificationDecodeFailed": {
+    "message": "No se pudieron decodificar los datos SVG"
+  },
+  "notificationFetchFailed": {
+    "message": "No se pudo obtener el SVG desde la URL"
+  },
+  "notificationOpenFailed": {
+    "message": "No se pudo abrir el SVG en una nueva pestaña"
+  },
+  "notificationPermissionDenied": {
+    "message": "Se requiere permiso para acceder a este SVG. Otorga acceso al sitio en la configuración de la extensión."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Copie un SVG d'une page web dans le presse-papiers en SVG ou PNG, l'ouvre dans un nouvel onglet ou dans l'éditeur gratuit Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "Image SVG"
+  },
+  "copyMenuTitle": {
+    "message": "Copier"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Copier comme bitmap"
+  },
+  "openMenuTitle": {
+    "message": "Ouvrir dans un nouvel onglet"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Ouvrir dans Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG copié dans le presse-papiers"
+  },
+  "notificationCopyFailed": {
+    "message": "Impossible de copier le SVG dans le presse-papiers"
+  },
+  "notificationDecodeFailed": {
+    "message": "Impossible de décoder les données SVG"
+  },
+  "notificationFetchFailed": {
+    "message": "Impossible de récupérer le SVG depuis l'URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Impossible d'ouvrir le SVG dans un nouvel onglet"
+  },
+  "notificationPermissionDenied": {
+    "message": "Autorisation requise pour accéder à ce SVG. Accordez l'accès au site dans les paramètres de l'extension."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Kopieert elke SVG op een webpagina als SVG of PNG naar het klembord, opent hem in een nieuw tabblad of in de gratis editor Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "SVG-afbeelding"
+  },
+  "copyMenuTitle": {
+    "message": "Kopiëren"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Kopiëren als bitmap"
+  },
+  "openMenuTitle": {
+    "message": "Openen in nieuw tabblad"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Openen in Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG gekopieerd naar klembord"
+  },
+  "notificationCopyFailed": {
+    "message": "Kan SVG niet naar klembord kopiëren"
+  },
+  "notificationDecodeFailed": {
+    "message": "Kan SVG-gegevens niet decoderen"
+  },
+  "notificationFetchFailed": {
+    "message": "Kan SVG niet ophalen van URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Kan SVG niet openen in nieuw tabblad"
+  },
+  "notificationPermissionDenied": {
+    "message": "Toestemming vereist om deze SVG te openen. Verleen toegang tot de site in de extensie-instellingen."
+  }
+}

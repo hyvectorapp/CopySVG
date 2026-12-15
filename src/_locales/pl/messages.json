@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Kopiuje dowolne SVG ze strony internetowej do schowka jako SVG lub PNG, otwiera je w nowej karcie lub w darmowym edytorze Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "Obraz SVG"
+  },
+  "copyMenuTitle": {
+    "message": "Kopiuj"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Kopiuj jako bitmapę"
+  },
+  "openMenuTitle": {
+    "message": "Otwórz w nowej karcie"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Otwórz w Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG skopiowano do schowka"
+  },
+  "notificationCopyFailed": {
+    "message": "Nie udało się skopiować SVG do schowka"
+  },
+  "notificationDecodeFailed": {
+    "message": "Nie udało się zdekodować danych SVG"
+  },
+  "notificationFetchFailed": {
+    "message": "Nie udało się pobrać SVG z adresu URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Nie udało się otworzyć SVG w nowej karcie"
+  },
+  "notificationPermissionDenied": {
+    "message": "Wymagane uprawnienie dostępu do tego SVG. Przyznaj dostęp do witryny w ustawieniach rozszerzenia."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Kopierar SVG-bilder från webbsidor till urklipp som SVG eller PNG, öppnar dem i ny flik eller i den kostnadsfria editorn Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "SVG-bild"
+  },
+  "copyMenuTitle": {
+    "message": "Kopiera"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Kopiera som bitmapp"
+  },
+  "openMenuTitle": {
+    "message": "Öppna i ny flik"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Öppna i Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG kopierad till urklipp"
+  },
+  "notificationCopyFailed": {
+    "message": "Kunde inte kopiera SVG till urklipp"
+  },
+  "notificationDecodeFailed": {
+    "message": "Kunde inte avkoda SVG-data"
+  },
+  "notificationFetchFailed": {
+    "message": "Kunde inte hämta SVG från URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Kunde inte öppna SVG i ny flik"
+  },
+  "notificationPermissionDenied": {
+    "message": "Behörighet krävs för att komma åt denna SVG. Ge webbplatsen åtkomst i tilläggets inställningar."
+  }
+}

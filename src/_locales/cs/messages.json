@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Kopíruje libovolné SVG z webové stránky do schránky jako SVG nebo PNG, otevře je na nové kartě nebo v bezplatném editoru Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "Obrázek SVG"
+  },
+  "copyMenuTitle": {
+    "message": "Kopírovat"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Kopírovat jako bitmapu"
+  },
+  "openMenuTitle": {
+    "message": "Otevřít v nové kartě"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Otevřít v Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG zkopírováno do schránky"
+  },
+  "notificationCopyFailed": {
+    "message": "Nepodařilo se zkopírovat SVG do schránky"
+  },
+  "notificationDecodeFailed": {
+    "message": "Nepodařilo se dekódovat data SVG"
+  },
+  "notificationFetchFailed": {
+    "message": "Nepodařilo se načíst SVG z URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Nepodařilo se otevřít SVG v nové kartě"
+  },
+  "notificationPermissionDenied": {
+    "message": "Pro přístup k tomuto SVG je vyžadováno oprávnění. Udělte přístup k webu v nastavení rozšíření."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Copia SVGs de páginas web para a área de transferência como SVG ou PNG, abre-os em uma nova aba ou no editor gratuito Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "Imagem SVG"
+  },
+  "copyMenuTitle": {
+    "message": "Copiar"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Copiar como bitmap"
+  },
+  "openMenuTitle": {
+    "message": "Abrir em nova aba"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Abrir no Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG copiado para a área de transferência"
+  },
+  "notificationCopyFailed": {
+    "message": "Não foi possível copiar o SVG para a área de transferência"
+  },
+  "notificationDecodeFailed": {
+    "message": "Não foi possível decodificar os dados SVG"
+  },
+  "notificationFetchFailed": {
+    "message": "Não foi possível obter o SVG da URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Não foi possível abrir o SVG em nova aba"
+  },
+  "notificationPermissionDenied": {
+    "message": "Permissão necessária para acessar este SVG. Conceda acesso ao site nas configurações da extensão."
+  }
+}

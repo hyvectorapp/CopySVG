@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Copia qualsiasi SVG di una pagina web negli appunti come SVG o PNG, lo apre in una nuova scheda o nell'editor gratuito Hyvector"
+  },
+  "contextMenuTitle": {
+    "message": "Immagine SVG"
+  },
+  "copyMenuTitle": {
+    "message": "Copia"
+  },
+  "copyBitmapMenuTitle": {
+    "message": "Copia come bitmap"
+  },
+  "openMenuTitle": {
+    "message": "Apri in una nuova scheda"
+  },
+  "openHyvectorMenuTitle": {
+    "message": "Apri in Hyvector"
+  },
+  "notificationCopied": {
+    "message": "SVG copiato negli appunti"
+  },
+  "notificationCopyFailed": {
+    "message": "Impossibile copiare l'SVG negli appunti"
+  },
+  "notificationDecodeFailed": {
+    "message": "Impossibile decodificare i dati SVG"
+  },
+  "notificationFetchFailed": {
+    "message": "Impossibile recuperare l'SVG dall'URL"
+  },
+  "notificationOpenFailed": {
+    "message": "Impossibile aprire l'SVG in una nuova scheda"
+  },
+  "notificationPermissionDenied": {
+    "message": "Autorizzazione necessaria per accedere a questo SVG. Concedi l'accesso al sito nelle impostazioni dell'estensione."
+  }
+}
